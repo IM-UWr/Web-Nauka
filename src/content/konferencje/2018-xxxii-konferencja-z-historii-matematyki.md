@@ -1,6 +1,12 @@
 ---
 tytul: "XXXII Konferencja z Historii Matematyki"
 tytul_en: "XXXII Conference on the History of Mathematics"
+tresc_en: |-
+  Organiser and scientific supervisor: W. Więsław.
+
+  [Conference programme](https://www.math.uni.wroc.pl/sites/default/files/xxxii_konferencja_z_historii_matematyki_2018_program.pdf) (in Polish)
+
+  [Information about the conference](https://www.math.uni.wroc.pl/sites/default/files/xxxii_konferencja_z_historii_matematyki_2018.pdf) (in Polish)
 poczatek: "2018-04-23"
 koniec: "2018-04-27"
 miejsce: "Będlewo"

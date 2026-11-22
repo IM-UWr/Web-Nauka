@@ -1,5 +1,6 @@
 ---
 tytul: "Contemporary Harmonic Analysis and its Synergies"
+tresc_en: Simons Semester in harmonic analysis.
 poczatek: "2024-08-01"
 koniec: "2024-09-30"
 miejsce: "Wrocław/Będlewo/Warszawa"

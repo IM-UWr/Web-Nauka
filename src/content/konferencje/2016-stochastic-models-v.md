@@ -1,5 +1,8 @@
 ---
 tytul: "Stochastic models V"
+tresc_en: |-
+  Organisers: K. Dębicki, Z. Palmowski, R. Szekli (chair), T. Rolski  
+  Co-organiser: Banach Center, Institute of Mathematics of the Polish Academy of Sciences
 poczatek: "2016-09-11"
 koniec: "2016-09-17"
 miejsce: "Będlewo"

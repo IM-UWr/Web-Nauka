@@ -1,5 +1,7 @@
 ---
 tytul: "Winter School in Abstract Analysis 2019"
+tresc_en: |-
+  From 26 January to 2 February the conference **Winterschool in Abstract Analysis, section Set Theory & Topology**, co-organised by the Mathematical Institute, University of Wrocław, takes place in Hejnice (Czech Republic). The Winterschool is an annual conference that has attracted specialists in set theory and topology for many years. This year the invited lectures will be given by James Cummings (Pittsburgh, USA), Miroslav Hušek (Prague, Czech Republic), Wiesław Kubiś (Prague, Czech Republic) and Jordi Lopez-Abad (Madrid, Spain).
 poczatek: "2019-01-26"
 koniec: "2019-02-02"
 miejsce: "Hejnice"

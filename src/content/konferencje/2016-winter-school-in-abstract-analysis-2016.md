@@ -1,5 +1,17 @@
 ---
 tytul: "Winter School in Abstract Analysis 2016"
+tresc_en: |-
+  Organisers:
+
+  - Mathematical Institute, University of Wrocław;
+  - Institute of Mathematics of the Czech Academy of Sciences,
+  - Institute of Mathematics, Charles University, Prague,
+  - Institute of Mathematics of the Hungarian Academy of Sciences,
+  - Institute of Mathematics, Šafárik University, Košice.
+
+  Venue: Hejnice near Liberec.
+
+  Contact: Prof. David Chodounsky (Czech Academy of Sciences), phone 420222090715, e-mail: [info@winterschool.eu](mailto:info@winterschool.eu).
 poczatek: "2016-01-30"
 koniec: "2016-02-06"
 miejsce: "Hejnice"

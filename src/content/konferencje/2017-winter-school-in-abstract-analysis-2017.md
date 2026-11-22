@@ -1,5 +1,9 @@
 ---
 tytul: "Winter School in Abstract Analysis 2017"
+tresc_en: |-
+  From 28 January to 4 February the conference **Winterschool in Abstract Analysis, section Set Theory & Topology**, co-organised by the Mathematical Institute, University of Wrocław, takes place in Hejnice (Czech Republic). The Winterschool is an annual conference that has attracted specialists in set theory and topology for many years. This year the invited lectures will be given by Joan Bagaria (Barcelona), David Aspero (Norwich), Andrew Marks (Los Angeles) and Christina Brech (São Paulo).
+
+  The conference is partly sponsored by the [International Visegrad Fund](http://www.visegradfund.org).
 poczatek: "2017-01-28"
 koniec: "2017-02-04"
 miejsce: "Hejnice"

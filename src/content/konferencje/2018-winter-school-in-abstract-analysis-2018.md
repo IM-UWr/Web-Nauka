@@ -1,5 +1,9 @@
 ---
 tytul: "Winter School in Abstract Analysis 2018"
+tresc_en: |-
+  From 27 January to 3 February the conference **Winterschool in Abstract Analysis, section Set Theory & Topology**, co-organised by the Mathematical Institute, University of Wrocław, takes place in Hejnice (Czech Republic). The Winterschool is an annual conference that has attracted specialists in set theory and topology for many years. This year the invited lectures will be given by Leandro Aurichi (São Paulo), Joel David Hamkins (New York) and Itay Neeman (Los Angeles).
+
+  The conference is partly sponsored by the [International Visegrad Fund](http://www.visegradfund.org).
 poczatek: "2018-01-27"
 koniec: "2018-02-03"
 miejsce: "Hejnice"

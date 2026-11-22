@@ -141,6 +141,12 @@ content:
       <!-- TEKST: Zwykły tekst. Akapity oddziela pusta linia. Pliki: wgraj w „Media” i wklej link. -->
       <!-- Rejestracja, program, plakat: wstaw link w osobnej linii. -->
       <!-- Program, rejestracja, opłaty: każda informacja w osobnym akapicie. -->
+  - name: tresc_en
+    label: Opis EN
+    description: "Opis po angielsku, w tym samym układzie co opis polski (te same linki i pliki). Puste = na stronie angielskiej pokaże się opis polski."
+    type: code
+    options:
+      format: markdown
   - name: strona
     label: Strona internetowa konferencji
     type: string

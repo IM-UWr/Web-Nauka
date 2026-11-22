@@ -20,7 +20,7 @@ tresc_en: |
 
   This overview was carried over from the previous website of the Institute and covers distinctions up to 2014. More recent achievements are listed on the [Achievements](/nauka/sukcesy) page.
 
-  ## Lectures and congresses {#lectures-and-congresses}
+  ## Lectures and congresses {#wykłady-i-kongresy}
 
   **International Congress of Mathematicians**
 
@@ -41,7 +41,7 @@ tresc_en: |
   - 1998 Kazimierz Urbanik,
   - 1993 Władysław Narkiewicz
 
-  ## Prizes and distinctions {#prizes-and-distinctions}
+  ## Prizes and distinctions {#nagrody-i-wyróżnienia}
 
   **Foundation for Polish Science Prize in exact sciences – the “Polish Nobel”**
 
@@ -53,7 +53,7 @@ tresc_en: |
 
   **Honorary doctorates**
 
-  - Kazimierz Urbanik (Wrocław University of Technology – 1995, University of Łódź – 1995),
+  - Kazimierz Urbanik (Wrocław University of Science and Technology – 1995, University of Łódź – 1995),
   - Hugo Steinhaus (University of Warsaw – 1958, Medical Academy in Wrocław – 1961, Adam Mickiewicz University – 1963, University of Wrocław – 1965),
   - Edward Marczewski (University of Wrocław – 1973),
   - Bronisław Knaster (Medical Academy in Wrocław – 1961),
@@ -135,7 +135,7 @@ tresc_en: |
   - 1980 Edward Dobrowolski,
   - 1971 Janusz Charatonik
 
-  ## Prizes of the Polish Mathematical Society {#prizes-of-the-polish-mathematical-society}
+  ## Prizes of the Polish Mathematical Society {#nagrody-polskiego-towarzystwa-matematycznego}
 
   **[Stefan Banach Prize](http://www.ptm.org.pl/kategorie/konkursy/nagrody-glowne-ptm/nagroda-glowna-ptm-im-stefana-banacha)**
 
@@ -231,7 +231,7 @@ tresc_en: |
   - 1957 Andrzej Hulanicki,
   - 1956 Stefan Paszkowski, Jan Mycielski
 
-  ## Scholarships {#scholarships}
+  ## Scholarships {#stypendia}
 
   **Minister of Science and Higher Education scholarship for outstanding young researchers**
 

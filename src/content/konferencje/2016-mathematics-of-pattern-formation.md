@@ -1,5 +1,6 @@
 ---
 tytul: "Mathematics of pattern formation"
+tresc_en: "Organisers: G. Karch, A. Marciniak-Czochra, P. Gwiazda"
 poczatek: "2016-09-11"
 koniec: "2016-09-16"
 miejsce: "Będlewo"
