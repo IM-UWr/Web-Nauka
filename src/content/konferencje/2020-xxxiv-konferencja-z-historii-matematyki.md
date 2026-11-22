@@ -14,4 +14,4 @@ opublikowany: true
 
 Przewodniczący Komitetu Organizacyjnego: W. Więsław
 
-**W związku z epidemią koronawirusa XXXIV Konferencja z Historii Matematyki została odwołana. Nowy termin konferencji to 17-21 maja 2021.**
+**W związku z epidemią koronawirusa XXXIV Konferencja z Historii Matematyki została odwołana. Nowy termin konferencji to 17–21 maja 2021.**

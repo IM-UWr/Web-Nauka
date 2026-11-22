@@ -14,4 +14,4 @@ opublikowany: true
 
 Organizator i opiekun naukowy: W. Więsław
 
-**W związku ze wzrostem epidemii koronawirusa, XXXIV Konferencja z Historii Matematyki została przeniesiona na przyszły rok. Odbędzie się w Będlewie w dniach 8-13 maja 2022 roku. **
+**W związku ze wzrostem epidemii koronawirusa, XXXIV Konferencja z Historii Matematyki została przeniesiona na przyszły rok. Odbędzie się w Będlewie w dniach 8-13 maja 2022 roku.**

@@ -49,7 +49,7 @@ tresc_en: |
 
   **Humboldt Research Award**
 
-  - 2000 Marek Bożejko
+  - 2001 Marek Bożejko
 
   **Honorary doctorates**
 
@@ -312,7 +312,7 @@ Zestawienie przeniesione z poprzedniej strony internetowej Instytutu; obejmuje w
 
 **Międzynarodowa Nagroda Humboldta**
 
-- 2000 Marek Bożejko
+- 2001 Marek Bożejko
 
 **Tytuł doktora honoris causa**
 

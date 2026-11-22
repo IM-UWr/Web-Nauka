@@ -1,5 +1,5 @@
 ---
-tytul: "19th Workshop: Noncommutative Probability, Noncommucative Harmonic Analysis and Related Topics, with Applications"
+tytul: "19th Workshop: Noncommutative Probability, Noncommutative Harmonic Analysis and Related Topics, with Applications"
 poczatek: "2022-07-31"
 koniec: "2022-08-06"
 miejsce: "Będlewo"
