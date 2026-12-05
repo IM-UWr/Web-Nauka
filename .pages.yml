@@ -207,8 +207,10 @@ content:
     - rok_od
     - rodzaj
     primary: tytul
-    sort: rok_od
-    order: desc
+    sort: [rok_od]
+    default:
+      sort: rok_od
+      order: desc
   fields:
   - name: tytul
     label: Tytuł projektu
@@ -395,8 +397,10 @@ content:
     fields:
     - rok
     primary: rok
-    sort: rok
-    order: desc
+    sort: [rok]
+    default:
+      sort: rok
+      order: desc
   fields:
   - name: rok
     label: Rok
@@ -466,8 +470,7 @@ content:
         label: IF (impact factor, opcjonalnie)
         type: string
       - name: uwagi
-        label: Uwagi (np. język
-        „w druku”): null
+        label: 'Uwagi (np. język, „w druku”)'
         type: string
 - name: strony
   label: Strony działu Nauka
